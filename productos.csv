@@ -1,0 +1,5 @@
+id,titulo,autor,categoria,precio,stock
+1,Local,yo,terror,2300.0,1
+2,ensayo,yo,terror,3500.0,2
+4,don quijote de la mancha,gabriel garcia marquez,historia,6000.0,3
+5,la oveja negra,nose,suspenso,3500.0,5

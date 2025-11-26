@@ -1,0 +1,4 @@
+id,fecha,cliente,producto,cantidad,descuento,bruto,neto
+S001,2025-11-24,carlos,1,1,0.02,2300.0,2254.0
+S002,2025-11-24,Luis,2,1,0.05,3500.0,3325.0
+S003,2025-11-24,Alfosn,4,2,0.0,12000.0,12000.0
